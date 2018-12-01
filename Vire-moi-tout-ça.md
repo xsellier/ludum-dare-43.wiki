@@ -40,3 +40,5 @@ On est en charge du recrutement mais aussi des licenciements.
 ## Évolution
 
 * Plus le personnel est ancien plus il coute cher
+
+![](https://raw.githubusercontent.com/xsellier/ludum-dare-43/master/assets/virezmoitoutca/virermoitoutca.png)
