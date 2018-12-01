@@ -9,7 +9,6 @@ Tu es le chef de mafia, tu as une taupe chez toi.
 
 ## Leviers
 
-### Levier
 * Tuer un de tes gars
   * Tu gagnes en cruauté
   * Perd un mec dans ton gang
