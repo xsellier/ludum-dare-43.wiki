@@ -16,3 +16,4 @@ Sacrifice de groupe
 Sacrifice sentimentaux:
 - Sacrifier quelqu'un chose qui nous est cher
 - Sacrifier un certain confort
+- Sacrifier quelque chose qui a de la valeur
