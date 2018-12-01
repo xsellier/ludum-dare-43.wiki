@@ -10,6 +10,8 @@ Réparer le moteur du vaisseau
 ## Éléments de gameplay
 
 Éléments aléatoires:
+* Daltonien
+* Voit trouble de loin
 * Fringale
 * Mal de l'espace
 * Pluie de météorite
