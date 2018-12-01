@@ -14,3 +14,6 @@
 * Ajouter de l’eau au puit
 
 ## Un Dieu bienfaisant qui converti les villages
+
+Idée similaire
+https://ldjam.com/events/ludum-dare/43/$124002/end-of-day-1
