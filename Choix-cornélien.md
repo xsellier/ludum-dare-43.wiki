@@ -1,4 +1,4 @@
-# La pauvreté
+# Choix cornélien
 
 Tu bosses pour moins que le SMIC. Et tu n'as pas de quoi te payer la bouffe, le chauffage et le savon.
 
