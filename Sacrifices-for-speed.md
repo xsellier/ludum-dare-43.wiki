@@ -61,3 +61,6 @@ Jeu de course que tu ne peux pas finir sans sacrifier quelque chose.
   * Tu gagnes en vitesse
 * Tu peux lancer le moteur :
   * Le vehicule des pierrafeu
+
+Idée similaire
+https://ldjam.com/events/ludum-dare/43/$121701/rolly-designer-nice-to-meet-you
