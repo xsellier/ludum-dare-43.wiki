@@ -62,5 +62,6 @@ Jeu de course que tu ne peux pas finir sans sacrifier quelque chose.
 * Tu peux lancer le moteur :
   * Le vehicule des pierrafeu
 
-Idée similaire
+Idées similaires
 https://ldjam.com/events/ludum-dare/43/$121701/rolly-designer-nice-to-meet-you
+https://ldjam.com/events/ludum-dare/43/$127172/ship-can-be-built
