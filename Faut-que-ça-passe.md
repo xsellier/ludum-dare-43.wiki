@@ -6,15 +6,17 @@ Jeu de plateforme ou la morphologie du personnage permet/bloque la progression d
 * Plus le joueur est petit, plus il est rapide, mais il n'a quasiment aucune force
 
 ## Grand
-
-
+* saute haut
+* passe pas partout
 
 ## Petit
-
-Tu te faufiles
+* tu te faufiles
+* saute moins haut
 
 ## Maigre
-
+* rapide
+* fragile
 
 ## Gros
-
+* lent
+* solide
