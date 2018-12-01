@@ -1,15 +1,15 @@
 # Trouve la taupe
 
 ## Contexte
-Tu es le chef de mafia, tu as une taupe chez toi. Mais tu as fait infiltrer une taupe chez ton adversaire.
+Tu es le chef de mafia, tu as une taupe chez toi.
 
 ## Objectifs
 * Trouver la/les taupe(s) dans tes rangs
-* Renverser le gang adversaire
+* Éviter de paraitre trop cruel sinon tu perds la face et ton gang se retourne contre toi.
 
 ## Leviers
 
-### Levier passif (défensif)
+### Levier
 * Tuer un de tes gars
   * Tu gagnes en cruauté
   * Perd un mec dans ton gang
@@ -24,8 +24,3 @@ Tu es le chef de mafia, tu as une taupe chez toi. Mais tu as fait infiltrer une 
     * Tu gagnes un indice sur la taupe
   * S'il ne sait rien:
     * Si tu as peu de respect, il te donne un faux indice
-
-### Levier actif (aggessif)
-* Soudoyer l'autre gang pour engager plus de taupes
-  * Tu perds de la tune
-  * Mais tu gagnes de la visiblité dans le gang adversaire
