@@ -24,3 +24,5 @@ Tu es le chef de mafia, tu as une taupe chez toi.
     * Tu gagnes un indice sur la taupe
   * S'il ne sait rien:
     * Si tu as peu de respect, il te donne un faux indice
+* Écouter les ragots de la rue
+  * Ça peut te donner un indice ou rien du tout
