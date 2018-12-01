@@ -12,3 +12,6 @@ Plusieurs profits de personnes:
 - Les personnes maléfiques
 
 A chaque type de meeting une interface différente, et tu dois signaler l'incident au plus tot au bon garde du corp suivant la cámera qui a détecté l'attentat.
+
+Idée similaire
+https://ldjam.com/events/ludum-dare/43/$123642/day-one-progress
