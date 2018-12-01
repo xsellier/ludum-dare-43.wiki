@@ -20,17 +20,17 @@ Genre:
 
 Différents types de colons:
 * Colon
-  * Actions: 
-  * Actions spéciales: 
+  * Actions: 6
+  * Actions spéciales: Baliser le terrain
 * Agriculteur
-  * Actions: 
-  * Actions spéciales: 
+  * Actions: 7
+  * Actions spéciales: Planter de la bouffe
 * Ingénieur
-  * Actions: 
-  * Actions spéciales: 
+  * Actions: 7
+  * Actions spéciales: Transformer la matiere premiere
 * Mécanicien
-  * Actions: 
-  * Actions spéciales: 
+  * Actions: 8
+  * Actions spéciales: Reparer le moteur
 * Géologue
-  * Actions: 
-  * Actions spéciales: 
+  * Actions: 10
+  * Actions spéciales: Trouver la matiere premiere
