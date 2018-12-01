@@ -15,3 +15,7 @@ A chaque type de meeting une interface différente, et tu dois signaler l'incide
 
 Idée similaire
 https://ldjam.com/events/ludum-dare/43/$123642/day-one-progress
+
+![](https://github.com/xsellier/ludum-dare-43/raw/master/assets/bodyguard/bodyguard-crowd.png)
+
+![](https://raw.githubusercontent.com/xsellier/ludum-dare-43/master/assets/bodyguard/multi-cam.png)
